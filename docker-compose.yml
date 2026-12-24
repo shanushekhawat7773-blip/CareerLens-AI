@@ -1,0 +1,41 @@
+services:
+  api:
+    build: .
+    container_name: axiomforge-api
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env.example
+    environment:
+      - OLLAMA_BASE_URL=http://host.docker.internal:11434
+      - CHROMA_PERSIST_DIR=/app/data/chroma_db
+      - APPROVED_BULLETS_PATH=/app/data/approved_bullets.json
+      - RUN_LOG_PATH=/app/data/run_logs.jsonl
+    volumes:
+      - ./data:/app/data
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    command: ["uvicorn", "app.api:app", "--host", "0.0.0.0", "--port", "8000"]
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 15s
+      timeout: 5s
+      retries: 3
+
+  ui:
+    build: .
+    container_name: axiomforge-ui
+    ports:
+      - "8501:8501"
+    depends_on:
+      - api
+    environment:
+      - AXIOMFORGE_API_URL=http://api:8000
+    command:
+      [
+        "streamlit",
+        "run",
+        "ui/streamlit_app.py",
+        "--server.address=0.0.0.0",
+        "--server.port=8501",
+      ]

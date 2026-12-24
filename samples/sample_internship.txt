@@ -1,0 +1,23 @@
+Role: AI Backend Engineering Intern
+Company: Solstice Cloud Labs
+
+Overview
+Join our Platform AI team to build reliable backend APIs and retrieval-augmented developer tools.
+
+Responsibilities
+- Build and test Python backend services powering internal LLM workflows.
+- Integrate vector search and relational storage with clear API contracts.
+- Collaborate with engineers via Git code reviews, CI/CD pipelines, and Agile sprints.
+
+Required Qualifications
+- Strong programming experience in Python and SQL.
+- Hands-on experience building REST APIs with FastAPI or Flask.
+- Working knowledge of PostgreSQL and automated testing with pytest.
+- Experience with Docker and Git version control.
+- Familiarity with LangGraph or LangChain for multi-step AI pipelines.
+
+Preferred Qualifications
+- Exposure to ChromaDB or other vector databases for RAG applications.
+- Experience deploying workloads to Kubernetes and AWS.
+- Knowledge of Redis caching and Prometheus observability.
+- Familiarity with TypeScript or React for internal dashboards.

@@ -1,0 +1,28 @@
+Maya Lin
+maya.lin@example.com | linkedin.com/in/mayalin-dev | github.com/mayalin-dev
+
+Education
+B.S. in Computer Science, Pacific State University (Expected May 2027)
+Relevant Coursework: Data Structures, Databases, Operating Systems, Machine Learning
+
+Technical Skills
+Languages: Python, JavaScript, TypeScript, SQL, Bash
+Frameworks: FastAPI, React, Node.js, Pydantic, pytest
+Data & Storage: PostgreSQL, SQLite, Pandas, NumPy, ChromaDB
+Tools: Git, Docker, Linux, REST APIs, CI/CD (GitHub Actions)
+
+Experience
+Software Engineering Intern, Northstar Analytics (Summer 2026)
+- Built REST APIs with FastAPI and PostgreSQL to serve weekly report exports for 3 internal teams.
+- Wrote 45 automated unit tests in pytest integrated into GitHub Actions CI/CD pipelines.
+- Optimized SQL query indexes, reducing dashboard endpoint latency from 920 ms to 240 ms.
+
+Projects
+CampusStudyRAG (Python, FastAPI, ChromaDB, React)
+- Developed a retrieval-augmented study assistant indexing lecture PDFs into ChromaDB for semantic search.
+- Containerized backend and frontend services using Docker Compose on Linux.
+- Designed a TypeScript and React interface displaying exact cited source lines beside each answer.
+
+BudgetPulse CLI (Python, SQLite, Pandas)
+- Worked on a personal expense analyzer that imports CSV bank statements and summarizes monthly categories.
+- Created reproducible CLI reports using Pandas and NumPy with input validation tests in pytest.
