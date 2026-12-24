@@ -1,10 +1,20 @@
-# CareerLens-AI (AxiomForge): Multi-Agent Career Intelligence Platform
+# CareerLens-AI (AxiomForge)
 
-> Repository: `https://github.com/shanushekhawat7773-blip/CareerLens-AI`
+### Multi-Agent Career Intelligence Platform
 
-AxiomForge (hosted as **CareerLens-AI**) is a multi-agent career analysis platform built with **LangGraph, FastAPI, Pydantic v2, ChromaDB, Streamlit, pytest, and Docker**.
+[![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![LangGraph](https://img.shields.io/badge/Orchestration-LangGraph-1C3C3C)](https://langchain-ai.github.io/langgraph/)
+[![FastAPI](https://img.shields.io/badge/API-FastAPI-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
+[![Streamlit](https://img.shields.io/badge/UI-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
+[![ChromaDB](https://img.shields.io/badge/Vector%20DB-ChromaDB-orange)](https://www.trychroma.com/)
+[![Tests](https://img.shields.io/badge/Tests-21%20passed-2ea44f)](tests/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-Upload a resume (**PDF**) and paste an internship description. AxiomForge produces:
+> **GitHub Repository:** [shanushekhawat7773-blip/CareerLens-AI](https://github.com/shanushekhawat7773-blip/CareerLens-AI)
+
+**CareerLens-AI (AxiomForge)** is an evidence-backed, multi-agent career analysis platform built with **LangGraph, FastAPI, Pydantic v2, ChromaDB, Streamlit, pytest, and Docker**.
+
+Upload a resume (**PDF**) and paste an internship description. CareerLens-AI returns:
 - A **deterministic Python match score (0–100)** with exact supporting resume lines cited verbatim
 - **Missing skills** separated into required vs. preferred
 - **Suggested resume bullet rewrites**, persisted **only after explicit human approval**
@@ -95,6 +105,10 @@ The LLM **never** guesses the match score. It is computed in [app/scoring.py](ap
 ├── .env.example
 ├── .gitignore
 ├── .dockerignore
+├── .github/
+│   └── workflows/
+│       └── ci.yml           # Automated pytest + 30-case eval GitHub Actions CI
+├── LICENSE                  # MIT License
 ├── requirements.txt
 ├── Dockerfile
 └── docker-compose.yml
