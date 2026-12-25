@@ -7,7 +7,7 @@
 [![FastAPI](https://img.shields.io/badge/API-FastAPI-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
 [![Streamlit](https://img.shields.io/badge/UI-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
 [![ChromaDB](https://img.shields.io/badge/Vector%20DB-ChromaDB-orange)](https://www.trychroma.com/)
-[![Tests](https://img.shields.io/badge/Tests-21%20passed-2ea44f)](tests/)
+[![CI](https://github.com/shanushekhawat7773-blip/CareerLens-AI/actions/workflows/ci.yml/badge.svg)](https://github.com/shanushekhawat7773-blip/CareerLens-AI/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 > **GitHub Repository:** [shanushekhawat7773-blip/CareerLens-AI](https://github.com/shanushekhawat7773-blip/CareerLens-AI)
