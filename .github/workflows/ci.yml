@@ -32,7 +32,7 @@ jobs:
           python -m py_compile app/api.py app/graph.py app/rag.py ui/streamlit_app.py eval/run_eval.py scripts/generate_samples.py
 
       - name: Run unit & integration tests
-        run: pytest -v
+        run: python -m pytest -v
 
       - name: Run 30-case deterministic evaluation
         run: python eval/run_eval.py --mode deterministic --output /tmp/eval_results.json
